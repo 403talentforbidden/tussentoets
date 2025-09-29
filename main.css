@@ -1,0 +1,115 @@
+body {
+    background-color: white;
+}
+
+header *, footer * {
+    margin-top: 0%;
+    margin-bottom: 0%;
+    padding-top: 1%;
+    padding-bottom: 1%;
+    background-color: #004080;
+    color: white;
+    text-align: center;
+}
+
+footer {
+    margin-top: 5%;
+}
+
+a {
+    color: #004080;
+}
+
+h1 {
+ color: #ffcc00;
+}
+
+h2 {
+    color: #0066cc;
+}
+
+img {
+    border-radius: 5%;
+    border-color: #004080;
+    border-style: solid;
+    width: 10%;
+    height: 10%;
+    padding: 1%;
+}
+
+table {
+    background-color: #f7fbff;
+}
+
+th {
+    background-color: #004080;
+    color: #ffcc00;
+}
+
+tr {
+    background-color: #e6f2ff;
+}
+
+nav {
+    text-align: center;
+    border: 2px solid #cce0ff;
+    color: #004080;
+    
+}
+
+nav a:hover {
+    background-color: #ff6600;
+    color: white;
+}
+
+a:hover {
+    color: #ff6600;
+}
+
+
+li:hover {
+    color:#ff6600;  
+}
+
+tr:hover {
+    background-color: #fffae6;
+}
+
+
+/*
+
+Nav tekst: #004080 
+
+Nav hover: 
+
+achtergrond: #ff6600 
+
+Tekst: white 
+
+Main achtergrond: white 
+
+H2: #0066cc 
+
+list hover: #ff6600 
+
+link: #004080 
+
+link hover: #ff6600 
+
+img border: #004080 
+
+table achtergornd: #f7fbff 
+
+table head: 
+
+achtergrond: #004080 
+
+tekst: #ffcc00 
+
+table row achtergrond: 
+
+normaal: #e6f2ff 
+
+hover: #fffae6 
+
+  */
